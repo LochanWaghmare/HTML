@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+
+<body>
+
+    <h1 align="center">Simple Calculator</h1>
+
+    <table border="1" cellpadding="10" cellspacing="0" align="center">
+        <tr>
+            <td colspan="4">
+                <input type="text" id="display" value="0" readonly>
+            </td>
+        </tr>
+        <tr>
+            <td><button onclick="clearDisplay()">C</button></td>
+            <td><button onclick="addOperator('/')">/</button></td>
+            <td><button onclick="addOperator('*')">*</button></td>
+            <td><button onclick="deleteLast()">DEL</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="addNumber('7')">7</button></td>
+            <td><button onclick="addNumber('8')">8</button></td>
+            <td><button onclick="addNumber('9')">9</button></td>
+            <td><button onclick="addOperator('-')">-</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="addNumber('4')">4</button></td>
+            <td><button onclick="addNumber('5')">5</button></td>
+            <td><button onclick="addNumber('6')">6</button></td>
+            <td><button onclick="addOperator('+')">+</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="addNumber('1')">1</button></td>
+            <td><button onclick="addNumber('2')">2</button></td>
+            <td><button onclick="addNumber('3')">3</button></td>
+            <td rowspan="2"><button onclick="showResult()">=</button></td>
+        </tr>
+        <tr>
+            <td colspan="2"><button onclick="addNumber('0')">0</button></td>
+            <td><button onclick="addNumber('.')">.</button></td>
+        </tr>
+    </table>
+
+    <script>
+        var firstNumber = "";
+        var operator = "";
+        var startNewNumber = false;
+
+        function addNumber(number) {
+            var display = document.getElementById("display");
+
+            if (startNewNumber || display.value == "0") {
+                display.value = number == "." ? "0." : number;
+                startNewNumber = false;
+            } else if (number != "." || display.value.indexOf(".") == -1) {
+                display.value = display.value + number;
+            }
+        }
+
+        function addOperator(selectedOperator) {
+            firstNumber = document.getElementById("display").value;
+            operator = selectedOperator;
+            startNewNumber = true;
+        }
+
+        function showResult() {
+            var display = document.getElementById("display");
+            var secondNumber = Number(display.value);
+            var result;
+
+            if (operator == "+") {
+                result = Number(firstNumber) + secondNumber;
+            } else if (operator == "-") {
+                result = Number(firstNumber) - secondNumber;
+            } else if (operator == "*") {
+                result = Number(firstNumber) * secondNumber;
+            } else if (operator == "/") {
+                result = Number(firstNumber) / secondNumber;
+            } else {
+                return;
+            }
+
+            display.value = result;
+            operator = "";
+            startNewNumber = true;
+        }
+
+        function clearDisplay() {
+            document.getElementById("display").value = "0";
+            firstNumber = "";
+            operator = "";
+            startNewNumber = false;
+        }
+
+        function deleteLast() {
+            var display = document.getElementById("display");
+            display.value = display.value.slice(0, -1);
+
+            if (display.value == "" || display.value == "-") {
+                display.value = "0";
+            }
+        }
+    </script>
+
+</body>
+</html>

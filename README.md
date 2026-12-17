@@ -13,9 +13,12 @@ This repository contains some of my basic HTML projects that I created while lea
 3. **College Timetable**
    A college timetable created using HTML tables.
 
+4. **Simple Calculator**
+   A calculator with a basic HTML layout and JavaScript for arithmetic operations. AI was used to help write the JavaScript.
+
 ### Technologies Used
 
-* HTML5
+ HTML5
 
 ### About
 
