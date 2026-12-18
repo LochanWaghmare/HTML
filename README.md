@@ -27,3 +27,17 @@ These projects are part of my learning journey as a Diploma student in Computer 
 ---
 
 **More projects coming soon... 🚀**
+
+
+### How to run
+
+1. Download or clone this repository.
+2. Open any `.html` file in a web browser.
+3. For the calculator, make sure JavaScript is enabled in your browser.
+
+### Project files
+
+- [Personal Portfolio](Personal%20portfolio.html)
+- [Student Registration Form](Student%20Registration%20Form.html)
+- [College Timetable](College%20Timetable.html)
+- [Simple Calculator](Calculator.html)
