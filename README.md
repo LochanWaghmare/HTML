@@ -18,7 +18,9 @@ This repository contains some of my basic HTML projects that I created while lea
 
 ### Technologies Used
 
- HTML5
+ - HTML5 for page structure
+- CSS for portfolio styling
+- JavaScript for calculator operations
 
 ### About
 
