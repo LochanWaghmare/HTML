@@ -1,21 +1,23 @@
 # HTML Projects
 
-This repository contains some of my basic HTML projects that I created while learning and practicing web development.
+Beginner web pages built while practicing HTML structure, forms, tables, and basic JavaScript.
 
-## Projects Included
+## Projects
 
-1. [Personal Portfolio](Personal%20portfolio.html) — A portfolio page containing my basic information, skills, and projects.
-2. [Student Registration Form](Student%20Registration%20Form.html) — A registration form using HTML form elements such as text fields, radio buttons, and dropdowns.
-3. [College Timetable](College%20Timetable.html) — A college timetable created using HTML tables.
-4. [Simple Calculator](Calculator.html) — A calculator with an HTML layout and JavaScript for arithmetic operations. AI was used to help write the JavaScript.
+| File | Description |
+| --- | --- |
+| [Personal Portfolio](Personal%20portfolio.html) | A portfolio with education, skills, and projects. |
+| [Student Registration Form](Student%20Registration%20Form.html) | A form demonstrating text fields, radio buttons, and dropdowns. |
+| [College Timetable](College%20Timetable.html) | A timetable displayed using an HTML table. |
+| [Simple Calculator](Calculator.html) | A calculator using JavaScript for arithmetic. AI helped write the JavaScript. |
 
-## How to Run
+## How to run
 
-1. Download or clone this repository.
-2. Open any `.html` file in a web browser.
-3. For the calculator, make sure JavaScript is enabled in your browser.
+1. Download or clone the repository.
+2. Open any HTML file in a web browser.
+3. Enable JavaScript in your browser to use the calculator.
 
-## Technologies Used
+## Technologies
 
 - HTML5 for page structure
 - CSS for portfolio styling
@@ -23,4 +25,8 @@ This repository contains some of my basic HTML projects that I created while lea
 
 ## About
 
-These projects are part of my learning journey as a Diploma student in Computer Science under the MSBTE curriculum. I will continue adding more projects as I learn new concepts.
+These projects are part of my learning journey as a Diploma student in Computer Science under the MSBTE curriculum.
+
+## Author
+
+Lochan Waghmare
